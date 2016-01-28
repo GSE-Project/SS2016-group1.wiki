@@ -1,0 +1,7 @@
+Welcome to the SS2016-group1 wiki!
+
+Please edit all wiki entries in AsciiDoc edit mode!
+
+Content:
+
+* link:IntrodcutionToProject[Introduction to project]
