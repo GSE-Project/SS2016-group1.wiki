@@ -3,3 +3,7 @@ Here you find the most important aspects about the wiki.
 * Use AsciiDoc
 * Learn to use bullet lists with "*"
 * Set links to other wiki articels, like: link:Home[Home] or link:http://www.google.com[Google]
+
+=== Additional tools ===
+
+* link:http://www.asciidocfx.com/[AsciiDocFX]
