@@ -1,1 +1,2 @@
 * link:IntroductionToWiki[Introduction to wiki]
+* link:ToreGuidelines[ToreGuidelines]
