@@ -1,6 +1,6 @@
 Welcome to the SS2016-group1 wiki!
 
-Please edit all wiki entries in AsciiDoc edit mode! This enables PDF Generation of the wiki.
+We recommend to edit all wiki entries in AsciiDoc edit mode! This enables PDF Generation of the wiki. We would also allow other techniques.
 
 Content:
 
