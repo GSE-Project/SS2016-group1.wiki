@@ -5,3 +5,4 @@ We recommend to edit all wiki entries in AsciiDoc edit mode! This enables PDF Ge
 Content:
 
 * link:IntrodcutionToProject[Introduction to project]
+* https://trello.com/b/Eg6bTFge/final-year-project
