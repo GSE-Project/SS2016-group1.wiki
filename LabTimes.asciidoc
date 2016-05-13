@@ -1,0 +1,43 @@
+== Regular Times
+
+==== Mo
+
+* 10:00 - ?? razadfki 
+* 11:00 - 17:00 bonkilejay 
+
+==== Tue
+
+* 12:30 - 16:30 ricarda42
+* 11:00 - 17:00 bonkilejay 
+* 11:00 - 18:00 mzeen
+
+
+==== Wed
+
+* 11:35 - 17:35 ricarda42
+* 11:40 - 19:30 mbaniasad
+
+==== Thu
+
+* 11:40 - 19:30 mbaniasad
+* 11:00 - 18:00 mzeen
+
+==== Fri
+
+* 10:00 - 16:00 ricarda42
+* 11:00 - 17:00 bonkilejay 
+
+== Sum
+
+Goal: about 16 h /week
+
+* ricard42: 15 h
+* mbaniasad: 16 h
+* mzeen: 14 h
+* razadfki: ??
+* bonkilejay: 15 h
+
+
+=== Absence days
+
+* Wed, May 18 - ricarda42 - Home office
