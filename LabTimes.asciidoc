@@ -10,6 +10,7 @@
 * 12:30 - 16:30 ricarda42
 * 11:00 - 17:00 bonkilejay 
 * 11:00 - 18:00 mzeen
+* 12:00 - 17:00 Sriramk88
 
 
 ==== Wed
@@ -22,11 +23,13 @@
 
 * 11:40 - 19:30 mbaniasad
 * 11:00 - 18:00 mzeen (absent)
+* 11:00 - 17:00 Sriramk88
 
 ==== Fri
 
 * 10:00 - 16:00 ricarda42
 * 11:00 - 17:00 bonkilejay 
+* 12:00 - 17:00 Sriramk88
 
 == Sum
 
@@ -37,7 +40,7 @@ Goal: about 16 h /week
 * mzeen: 14 h
 * razadfki: 14 h
 * bonkilejay: 15 h
-* Sriramk88: ??
+* Sriramk88: 16 h
 
 
 === Absence days
