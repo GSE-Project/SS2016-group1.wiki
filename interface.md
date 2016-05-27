@@ -16,8 +16,8 @@ first Post request would be sent to server with following data
 
             ./updateBusStatus   
             {
-                "Line_id":number,
-                "bus_id" :number 
+                "lineId":number,
+                "busId" :number 
                 //,"driving" : true   -- in the future itterations there may be more data
             }
 
@@ -36,10 +36,8 @@ device would send Post request for updating realTimeData for the bus in differen
 
         ./realTimeData
         {
-            "bus_id":number,
+            "busId":number,
             "position":{ "type": "Point", "coordinates": [-12.4203, 11.968046] }
             "timeStamp":1098174234000
         }
 
----
-using geojson for positioning is not confirmed yet.
