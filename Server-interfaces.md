@@ -17,7 +17,7 @@ Time := Time
 	"busses":[{
 		"id":number,
 		"numberPlate":"string",
-                "lineId":"BigInt"
+                "lineId":"BigInt",
 		"color":"string",
 		"picture":"string"
     }],
