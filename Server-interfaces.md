@@ -43,7 +43,6 @@ Time := Time
                 {
                     "id": "number",
                     "route": {
-                        "geometry": {
                             "type": "LineString",
                             "coordinates": [
                                 [
@@ -52,7 +51,6 @@ Time := Time
                                 ],
                                 ...
                             ]
-                        }
                     }
                 }
             ],
