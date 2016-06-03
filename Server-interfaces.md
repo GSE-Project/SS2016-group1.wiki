@@ -5,7 +5,7 @@
 String := varchar(255)    
 Number := bigint   
 timeStamp :=  standard unix timestamp    
-Double := double   
+Double := double   (values will be rounded to 6 decimal places. gps tools are accurate to 6 decimal placess )
 Time := Time
 ***
 
