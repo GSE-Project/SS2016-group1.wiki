@@ -84,7 +84,7 @@ Time := Time
             "stops":1098174234000
         }
 
-./busses/:id   
+./busses/:id     -- :id means the ':id' is dynamic and will be replaced by a number which would be interpreted as the id parameter.   
 
         {
         	"position":{ "type": "Point", "coordinates": [-12.4203, 11.968046] },
