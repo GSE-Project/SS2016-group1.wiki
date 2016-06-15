@@ -89,6 +89,7 @@ Time := Time
 
         {
         	"position":{ "type": "Point", "coordinates": [-12.4203, 11.968046] },
+                "takenSeats":number,
 	        "delay":"int" 
         }
 
@@ -97,7 +98,8 @@ Post  ./realTimeData
 
         {
             "busId":number,
-            "position":{  "type": "Point",    "coordinates": [double , double]  }
+            "position":{  "type": "Point",    "coordinates": [double , double]  },
+            "takenSeats":number,
             "timeStamp":timeStamp
         }
 
