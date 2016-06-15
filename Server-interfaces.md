@@ -6,7 +6,9 @@ String := varchar(255)
 Number := bigint   
 timeStamp :=  standard unix timestamp    
 Double := double   (values will be rounded to 6 decimal places. gps tools are accurate to 6 decimal placess )
-Time := Time
+Time := Time    
+
+for data values that are mentioned to follow standard values check [server standard values](https://github.com/GSE-Project/SS2016-group1/wiki/server-standard-values)
 ***
 
 ##Interfaces:
@@ -140,11 +142,11 @@ will retrun a list of customStops with the given query values
             "location": {  "type": "Point",    "coordinates": [double , double]  },
             "numberOfPersons": number,
             "deviceID": string,
-            "state": number //follwoing [standard s1 in server]((https://github.com/GSE-Project/SS2016-group1/wiki/server-standard-values))
+            "state": number //follwoing standard s1 in server
             "info": {
                 "name": "string",
                 "address": "string",
-                "assistance": [number,number...] //following [standard s2 in server](https://github.com/GSE-Project/SS2016-group1/wiki/server-standard-values)
+                "assistance": [number,number...] //following standard s2 in server
             }
         },...
         ]
@@ -153,6 +155,6 @@ Post /customStops/{customstopId}
 updateing the a customStatus object's status. 
 
         {
-            status=number //following [standard s1 in server](https://github.com/GSE-Project/SS2016-group1/wiki/server-standard-values)
+            status=number //following standard s1 in server
         }
 
