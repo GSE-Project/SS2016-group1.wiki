@@ -35,7 +35,7 @@
 
 Goal: about 16 h /week
 
-* ricard42: 15 h
+* ricarda42: 15 h
 * mbaniasad: 16 h
 * mzeen: 14 h
 * razadfki: 14 h
