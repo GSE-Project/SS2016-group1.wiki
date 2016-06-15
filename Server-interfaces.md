@@ -140,11 +140,11 @@ will retrun a list of customStops with the given query values
             "location": {  "type": "Point",    "coordinates": [double , double]  },
             "numberOfPersons": number,
             "deviceID": string,
-            "state": number //follwoing standard in server
+            "state": number //follwoing [standard s1 in server]((https://github.com/GSE-Project/SS2016-group1/wiki/server-standard-values))
             "info": {
                 "name": "string",
                 "address": "string",
-                "assistance": [number,number...] //following standard s2 in server
+                "assistance": [number,number...] //following [standard s2 in server](https://github.com/GSE-Project/SS2016-group1/wiki/server-standard-values)
             }
         },...
         ]
@@ -153,6 +153,6 @@ Post /customStops/{customstopId}
 updateing the a customStatus object's status. 
 
         {
-            status=number //following standard s1 in server
+            status=number //following [standard s1 in server](https://github.com/GSE-Project/SS2016-group1/wiki/server-standard-values)
         }
 
