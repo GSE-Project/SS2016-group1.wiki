@@ -110,3 +110,49 @@ POST ./updateBusStatus
             "lineId":number,
             "busId" :number 
         }        
+
+##custm stop interfaces
+
+POST ./customStops. --has return value as described [rfc7231](https://tools.ietf.org/html/rfc7231#section-4.3)
+
+        {
+            "lineId": number,
+            "pickUpTime": linuxTimeStamp , ---1098174234000 
+            "location": {  "type": "Point",    "coordinates": [double , double]  },
+            "numberOfPersons": number,
+            "deviceID": string,
+            "info": {
+                "name": "string",
+                "address": "string",
+                "assistance": [number,number...]
+            }
+        }
+
+
+Get /customStops?id={request_id}&deviceId={device_id}   
+will retrun a list of customStops with the given query values
+
+        [
+        {
+            "id":number,
+            "lineId": number,
+            "pickUpTime": linuxTimeStamp , //1098174234000 
+            "location": {  "type": "Point",    "coordinates": [double , double]  },
+            "numberOfPersons": number,
+            "deviceID": string,
+            "state": number //follwoing standard in server
+            "info": {
+                "name": "string",
+                "address": "string",
+                "assistance": [number,number...] //following standard s2 in server
+            }
+        },...
+        ]
+
+Post /customStops/{customstopId}   
+updateing the a customStatus object's status. 
+
+        {
+            status=number //following standard s1 in server
+        }
+
