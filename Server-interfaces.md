@@ -131,7 +131,7 @@ POST ./customStops. --has return value as described [rfc7231](https://tools.ietf
         }
 
 
-Get /customStops?id={request_id}&deviceId={device_id}   
+Get /customStops?requestId={request_id}&deviceId={device_id}   
 will retrun a list of customStops with the given query values
 
         [
