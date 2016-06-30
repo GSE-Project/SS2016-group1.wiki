@@ -5,6 +5,8 @@ S1- CustomStopStatus values
         3. rejected   
         4. completed   
         5. not shown up   
+        6. canceled   
+
         
 S2- Assistance values   
 
