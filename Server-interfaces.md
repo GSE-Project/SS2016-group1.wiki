@@ -122,7 +122,7 @@ POST ./customStops. --has return value as described [rfc7231](https://tools.ietf
             "pickUpTime": linuxTimeStamp , ---1098174234000 
             "location": {  "type": "Point",    "coordinates": [double , double]  },
             "numberOfPersons": number,
-            "deviceID": string,
+            "deviceId": string,
             "info": {
                 "name": "string",
                 "address": "string",
@@ -141,8 +141,8 @@ will retrun a list of customStops with the given query values
             "pickUpTime": linuxTimeStamp , //1098174234000 
             "location": {  "type": "Point",    "coordinates": [double , double]  },
             "numberOfPersons": number,
-            "deviceID": string,
-            "state": number //follwoing standard s1 in server
+            "deviceId": string,
+            "status": number //follwoing standard s1 in server
             "info": {
                 "name": "string",
                 "address": "string",
@@ -157,4 +157,3 @@ updateing the a customStatus object's status.
         {
             status=number //following standard s1 in server
         }
-
