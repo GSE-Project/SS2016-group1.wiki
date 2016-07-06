@@ -138,6 +138,7 @@ will retrun a list of customStops with the given query values
         {
             "id":number,
             "lineId": number,
+            "busId": number,
             "pickUpTime": linuxTimeStamp , //1098174234000 
             "location": {  "type": "Point",    "coordinates": [double , double]  },
             "numberOfPersons": number,
@@ -155,5 +156,6 @@ Post /customStops/{customstopId}
 updateing the a customStatus object's status. 
 
         {
-            status=number //following standard s1 in server
+            status=number,//following standard s1 in server
+            busId=number
         }
