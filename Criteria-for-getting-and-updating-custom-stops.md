@@ -18,7 +18,7 @@ Also status updates of a custom stop should not be possible in general; for exam
 Consider a bus driver with given busId and lineId sends a new status. Depending on prerequisites and the status sent, the following updates will be executed:
 
 Updated Status|Filtering criteria                                   |Changes in data base               |Context
---------------|-----------------------------------------------------|-----------------------------------|-------
+--------------|-----------------------------------------------------|-----------------------------------|---------------
 2             |`status==1`                                          |`status=2; acceptingBus=busId`     |Status was pending, bus accepts the custom stop
 3             |`status==1 && rejectingBus.length==#busses on lineId`|`rejectingBus.add(busId); status=3`|Status was pending, bus rejects the custom stop and all other busses on this line also rejected it.
 3             |`status==1 && rejectingBus.length!=#busses on lineId`|`rejectingBus.add(busId)`;         |Status was pending, bus rejects the custom stop, but other busses have not rejected it yet.
