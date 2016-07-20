@@ -113,7 +113,7 @@ POST ./updateBusStatus
             "busId" :number 
         }        
 
-##custm stop interfaces
+##custom stop interfaces
 
 POST ./customStops. --has return value as described [rfc7231](https://tools.ietf.org/html/rfc7231#section-4.3)
 
@@ -131,8 +131,19 @@ POST ./customStops. --has return value as described [rfc7231](https://tools.ietf
         }
 
 
-Get /customStops?requestId={request_id}&deviceId={device_id}   
-will retrun a list of customStops with the given query values
+GET /customStops?requestId={request_id}&deviceId={device_id}   
+will return a list of customStops with deviceId and requestId as given.
+
+GET ./customStops?requestId={request_id}
+will return a list of customStops with requestId as given.
+
+GET ./customStops?deviceId={device_id}
+will return a list of customStops with deviceId as given.
+
+GET ./customStops?lineId={lineId}&busId={busId}
+will return a list of all custom stops which fulfil the criteria as given [here]()
+
+Output will be of the form:
 
         [
         {
@@ -143,7 +154,7 @@ will retrun a list of customStops with the given query values
             "location": {  "type": "Point",    "coordinates": [double , double]  },
             "numberOfPersons": number,
             "deviceId": string,
-            "status": number //follwoing standard s1 in server
+            "status": number //following standard s1 in server
             "info": {
                 "name": "string",
                 "address": "string",
@@ -152,8 +163,9 @@ will retrun a list of customStops with the given query values
         },...
         ]
 
+
 Post /customStops/{customstopId}   
-updateing the a customStatus object's status. 
+updating the a customStatus object's status. 
 
         {
             status=number,//following standard s1 in server
