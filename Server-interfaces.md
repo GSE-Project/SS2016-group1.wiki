@@ -168,6 +168,6 @@ Post /customStops/{customstopId}
 updating the a customStatus object's status. 
 
         {
-            status=number,//following standard s1 in server
-            busId=number
+            "status":number,//following standard s1 in server
+            "busId":number
         }
