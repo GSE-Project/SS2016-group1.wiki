@@ -141,7 +141,7 @@ GET ./customStops?deviceId={device_id}
 will return a list of customStops with deviceId as given.
 
 GET ./customStops?lineId={lineId}&busId={busId}
-will return a list of all custom stops which fulfil the criteria as given [here]()
+will return a list of all custom stops which fulfil the criteria as given [here.](https://github.com/GSE-Project/SS2016-group1/wiki/Criteria-for-getting-and-updating-custom-stops)
 
 Output will be of the form:
 
